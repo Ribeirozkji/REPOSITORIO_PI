@@ -1,0 +1,174 @@
+.marketing-page {
+  min-height: 100vh;
+  background: #eef4f8;
+  color: #1f2937;
+}
+
+.marketing-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 36px 40px 86px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #063b52 0%, #095c7c 58%, #0ea5e9 100%);
+}
+
+.marketing-hero h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  font-weight: 800;
+}
+
+.marketing-hero p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.marketing-eyebrow {
+  color: #e0a924;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.marketing-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #095c7c;
+  font-weight: 700;
+}
+
+.marketing-content {
+  width: min(1180px, calc(100% - 32px));
+  margin: -52px auto 0;
+  padding-bottom: 64px;
+}
+
+.marketing-metric-card,
+.marketing-panel,
+.marketing-channel-card {
+  border: 1px solid rgba(9, 92, 124, 0.1);
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.marketing-metric-card {
+  height: 100%;
+  padding: 22px;
+}
+
+.marketing-metric-card svg {
+  color: #095c7c;
+}
+
+.marketing-metric-card span,
+.marketing-metric-card small {
+  display: block;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.marketing-metric-card strong {
+  display: block;
+  margin: 12px 0 6px;
+  color: #0f172a;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.marketing-panel {
+  height: 100%;
+  padding: 24px;
+}
+
+.marketing-panel-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.marketing-panel-header h2 {
+  margin: 2px 0 0;
+  color: #0f172a;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.marketing-table {
+  margin-bottom: 0;
+}
+
+.marketing-table thead th {
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.marketing-opportunity-list {
+  display: grid;
+  gap: 14px;
+}
+
+.marketing-opportunity-list > div {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.marketing-opportunity-list span {
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: #e0a924;
+}
+
+.marketing-opportunity-list p {
+  margin: 0;
+  color: #334155;
+  font-weight: 700;
+}
+
+.marketing-channel-card {
+  display: flex;
+  gap: 16px;
+  height: 100%;
+  padding: 22px;
+}
+
+.marketing-channel-card svg {
+  flex: 0 0 auto;
+  color: #0ea5e9;
+}
+
+.marketing-channel-card h3 {
+  margin: 0 0 6px;
+  color: #0f172a;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.marketing-channel-card p {
+  margin: 0;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .marketing-hero {
+    flex-direction: column;
+    padding: 28px 20px 76px;
+  }
+
+  .marketing-content {
+    width: min(100% - 20px, 1180px);
+  }
+}

@@ -1,0 +1,118 @@
+# 📊 HostFlow Dashboard
+
+Dashboard completo para gestão de pousadas/hotéis, integrado a banco de dados MySQL.
+Inclui dados de reservas, hóspedes, insights analíticos e gráficos interativos.
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+### ⚙️ Backend:
+- **Node.js**
+- **Express.js**
+- **MySQL2 (mysql2/promise)**
+- **CORS**
+
+### 🖥️ Frontend:
+- **React**
+- **React-Bootstrap**
+- **Axios**
+- **React Router DOM**
+- **React-ChartJS-2**
+- **Chart.js**
+
+---
+
+## 📝 Pré-requisitos
+
+- Node.js >= 14.x
+- npm >= 6.x
+- MySQL instalado e em execução
+- Banco `host` configurado (use script `SQL_Host_Flow.sql` fornecido)
+
+---
+
+## 🔧 Instalação e execução
+
+### 1️⃣ Clone o repositório:
+```bash
+git clone <seu-repositorio>
+cd <seu-repositorio>
+```
+
+---
+
+### 2️⃣ Configure o banco de dados:
+- Execute o script SQL `SQL_Host_Flow.sql` no seu MySQL:
+  ```sql
+  SOURCE /caminho/para/SQL_Host_Flow.sql;
+  ```
+
+---
+
+### 3️⃣ Backend:
+
+```bash
+cd backend
+npm install
+node server.jscl
+```
+
+📦 O servidor rodará em:
+```
+http://localhost:3001
+```
+
+---
+
+### 4️⃣ Frontend:
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+📦 O React app rodará em:
+```
+http://localhost:3000
+```
+
+---
+
+### 🔀 Split no terminal (recomendado para desenvolvimento)
+
+Use **dois terminais lado a lado** ou **divida o terminal (exemplo: VS Code `Ctrl + \\`)**:
+
+#### Exemplo layout VS Code:
+
+| Terminal 1: Backend  | Terminal 2: Frontend |
+| -------------------- | -------------------- |
+| `node server.js`     | `npm start`          |
+
+---
+
+## 🖼️ Funcionalidades visuais:
+
+✅ Dashboard completo com:
+- Insights rápidos (Total de Reservas, Confirmadas, Receita Total)
+- Gráfico de **Reservas por Mês**
+- Gráfico de **Status das Reservas**
+- Gráfico de **Receita por Mês**
+- Gráfico de **Reservas por Acomodação**
+- Gráfico de **Leads por Etapa**
+- Gráfico de **Aniversariantes por Mês**
+- Tabela de reservas com botões "Editar" e "Atualizar" (não funcionais ainda)
+
+---
+
+## 🔒 Observações:
+- API backend pronta para integrar novos endpoints facilmente.
+- Gráficos baseados nos dados reais armazenados no MySQL.
+
+---
+
+## 📝 Licença
+Projeto desenvolvido para fins acadêmicos e estudo.
+
+---

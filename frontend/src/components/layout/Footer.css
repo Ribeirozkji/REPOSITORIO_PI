@@ -1,0 +1,145 @@
+/* src/components/layout/Footer.css */
+
+.footer-institucional {
+  margin-top: auto;
+  background-color: #0f2430;
+  color: #cbd8e0;
+  padding: 56px 0 0;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 14px;
+}
+
+.footer-brand:hover {
+  color: #ffffff;
+}
+
+.footer-brand-plus {
+  color: #e0a924;
+}
+
+.footer-descricao {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: #93aab8;
+  padding-right: 16px;
+}
+
+.footer-contatos {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.footer-contato-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #93aab8;
+}
+
+.footer-titulo {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer-nav {
+  gap: 4px;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #93aab8;
+  font-size: 0.88rem;
+  padding: 5px 0;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+.footer-texto {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #93aab8;
+}
+
+.footer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.footer-btn-primario {
+  background-color: #095c7c;
+  color: #ffffff;
+}
+
+.footer-btn-primario:hover {
+  background-color: #0a6b8f;
+  color: #ffffff;
+}
+
+.footer-btn-secundario {
+  border: 1px solid #2c4a5a;
+  color: #dbe7ee;
+}
+
+.footer-btn-secundario:hover {
+  border-color: #e0a924;
+  color: #e0a924;
+}
+
+.footer-divisor {
+  border-color: #24404f;
+  opacity: 0.6;
+  margin: 36px 0 0;
+}
+
+.footer-base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px 0 26px;
+  font-size: 0.8rem;
+  color: #7d95a3;
+}
+
+.footer-base-links {
+  display: inline-flex;
+  gap: 18px;
+}
+
+.footer-base-links a {
+  color: #93aab8;
+  text-decoration: none;
+}
+
+.footer-base-links a:hover {
+  color: #ffffff;
+}

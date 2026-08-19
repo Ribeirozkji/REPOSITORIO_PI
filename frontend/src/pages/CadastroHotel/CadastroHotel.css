@@ -1,0 +1,293 @@
+/* src/pages/CadastroHotel/CadastroHotel.css */
+
+.cadastro-hotel-page {
+  min-height: 100vh;
+  background-color: #f7fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.cadastro-hotel-topbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e6edf2;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.cadastro-hotel-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: #095c7c;
+  text-decoration: none;
+}
+
+.cadastro-hotel-brand-plus {
+  color: #e0a924;
+}
+
+.cadastro-hotel-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #475569;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.cadastro-hotel-back:hover {
+  color: #095c7c;
+  background-color: #eef4f8;
+}
+
+.cadastro-hotel-intro {
+  position: sticky;
+  top: 110px;
+}
+
+.cadastro-hotel-intro-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #eef4f8;
+  color: #095c7c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.cadastro-hotel-title {
+  font-weight: 800;
+  color: #0f172a;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.cadastro-hotel-subtitle {
+  color: #64748b;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.cadastro-hotel-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cadastro-hotel-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cadastro-hotel-step-num {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #095c7c;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cadastro-hotel-steps strong {
+  display: block;
+  color: #1e293b;
+  font-size: 0.92rem;
+}
+
+.cadastro-hotel-steps small {
+  color: #64748b;
+  font-size: 0.82rem;
+}
+
+.cadastro-hotel-session-alert {
+  border-radius: 16px;
+  border: 1px solid #fbbf24;
+  background-color: #fffbeb;
+}
+
+.cadastro-hotel-feedback {
+  border-radius: 14px;
+}
+
+.cadastro-hotel-card {
+  overflow: hidden;
+}
+
+.cadastro-hotel-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.cadastro-hotel-card-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #095c7c;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cadastro-hotel-card-title {
+  font-weight: 800;
+  color: #0f172a;
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.cadastro-hotel-card-subtitle {
+  color: #64748b;
+  font-size: 0.88rem;
+}
+
+.cadastro-hotel-label {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cadastro-hotel-input-wrap {
+  position: relative;
+}
+
+.cadastro-hotel-input-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cadastro-hotel-input-wrap .form-control {
+  padding-left: 44px;
+}
+
+.cadastro-hotel-preco-preview {
+  display: block;
+  margin-top: 6px;
+}
+
+.cadastro-hotel-stars {
+  display: flex;
+  gap: 6px;
+  padding: 6px 0;
+}
+
+.cadastro-hotel-star-btn {
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.cadastro-hotel-star-btn:hover {
+  transform: scale(1.12);
+}
+
+.cadastro-hotel-star-filled {
+  color: #e0a924;
+  fill: #e0a924;
+}
+
+.cadastro-hotel-star-empty {
+  color: #cbd5e1;
+}
+
+.cadastro-hotel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cadastro-hotel-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.cadastro-hotel-tag:hover {
+  border-color: #095c7c;
+  color: #095c7c;
+}
+
+.cadastro-hotel-tag-active {
+  background-color: #095c7c;
+  border-color: #095c7c;
+  color: #ffffff;
+}
+
+.cadastro-hotel-gerenciar {
+  margin-top: 8px;
+}
+
+.cadastro-hotel-list-title {
+  font-weight: 800;
+  color: #0f172a;
+  font-size: 1.2rem;
+}
+
+.cadastro-hotel-item {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cadastro-hotel-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(2, 132, 199, 0.08) !important;
+}
+
+.cadastro-hotel-quality {
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.cadastro-hotel-item-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #334155;
+  background-color: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 999px;
+}

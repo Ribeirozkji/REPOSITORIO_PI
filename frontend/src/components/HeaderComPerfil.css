@@ -1,0 +1,55 @@
+.header-com-perfil {
+  background-color: #ffffff;
+}
+
+.perfil-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.2);
+}
+
+.perfil-dropdown .dropdown-toggle::after {
+  display: none;
+}
+
+.perfil-menu {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  min-width: 220px;
+}
+
+.perfil-menu .dropdown-item {
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.perfil-menu .dropdown-item:hover {
+  background-color: #f0f7fc;
+  color: #0284c7 !important;
+}
+
+.perfil-menu .dropdown-item.text-danger:hover {
+  background-color: #fee;
+  color: #dc3545 !important;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .perfil-dropdown .dropdown-toggle {
+    font-size: 0.9rem;
+  }
+
+  .perfil-avatar {
+    width: 35px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+}
